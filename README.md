@@ -8,8 +8,8 @@ No es un clon completo del repositorio original; consulta `docs/ORIGIN.md`.
 
 | Trabajo | Modelo | Razonamiento | Agente |
 |---|---|---|---|
-| Codificación, pruebas, integración y pensamiento rutinario | GPT-6.1 Sol (`gpt-6.1-sol`) | Extra High (`xhigh`) | Root / `code_executor` |
-| Decisiones de arquitectura o planificación críticas solamente | GPT-6 Astra (`gpt-6-astra`) | Extra High (`xhigh`) | `critical_planner` |
+| Codificación, pruebas, integración y pensamiento rutinario | GPT-6.2 Sol (`gpt-6.2-sol`) | Extra High (`xhigh`) | Root / `code_executor` |
+| Decisiones de arquitectura o planificación críticas solamente | GPT-6.2 Astra (`gpt-6.2-astra`) | Extra High (`xhigh`) | `critical_planner` |
 | Criterios visuales, UI/UX, layout, responsive, revisión visual | GPT-6.1 Terra (`gpt-6.1-terra`) | High (`high`) | `visual_designer` |
 | README, ADR, API docs, manuales, documentación | GPT-6 Luna (`gpt-6-luna`) | Extra High (`xhigh`) | `technical_writer` |
 
@@ -79,7 +79,7 @@ el instalador conserva configuraciones existentes; un root seleccionado en la
 interfaz podría diferir de Sol. Para forzar Sol al iniciar desde CLI:
 
 ```powershell
-codex -m gpt-6.1-sol -c model_reasoning_effort=xhigh
+codex -m gpt-6.2-sol -c model_reasoning_effort=xhigh
 ```
 
 ## Fuentes de configuración

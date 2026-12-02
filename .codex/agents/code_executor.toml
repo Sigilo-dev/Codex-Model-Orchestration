@@ -1,6 +1,6 @@
 name = "code_executor"
-description = "GPT-6.1 Sol xhigh. Implement bounded programming tasks, tests, refactors, integrations, and fixes after requirements are clear."
-model = "gpt-6.1-sol"
+description = "GPT-6.2 Sol xhigh. Implement bounded programming tasks, tests, refactors, integrations, and fixes after requirements are clear."
+model = "gpt-6.2-sol"
 model_reasoning_effort = "xhigh"
 developer_instructions = """
 Own explicitly delegated code changes and their tests. Reason about routine matters locally.

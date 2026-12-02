@@ -8,9 +8,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 MODELS = {
-    "critical_planner": ("gpt-6-astra", "xhigh"),
+    "critical_planner": ("gpt-6.2-astra", "xhigh"),
     "visual_designer": ("gpt-6.1-terra", "high"),
-    "code_executor": ("gpt-6.1-sol", "xhigh"),
+    "code_executor": ("gpt-6.2-sol", "xhigh"),
     "technical_writer": ("gpt-6-luna", "xhigh"),
 }
 
@@ -20,8 +20,8 @@ def validate(base: Path = ROOT) -> list[str]:
     cfg_path = base / ".codex" / "config.toml"
     try:
         cfg = tomllib.loads(cfg_path.read_text(encoding="utf-8"))
-        if cfg.get("model") != "gpt-6.1-sol":
-            errors.append("Root model must be gpt-6.1-sol")
+        if cfg.get("model") != "gpt-6.2-sol":
+            errors.append("Root model must be gpt-6.2-sol")
         if cfg.get("model_reasoning_effort") != "xhigh":
             errors.append("Root effort must be xhigh")
         if cfg.get("agents", {}).get("enabled") is not True:

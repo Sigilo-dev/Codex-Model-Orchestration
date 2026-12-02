@@ -29,9 +29,9 @@ class PackageTests(unittest.TestCase):
 
     def test_four_models_with_requested_effort(self):
         self.assertEqual(validator.MODELS, {
-            "critical_planner": ("gpt-6-astra", "xhigh"),
+            "critical_planner": ("gpt-6.2-astra", "xhigh"),
             "visual_designer": ("gpt-6.1-terra", "high"),
-            "code_executor": ("gpt-6.1-sol", "xhigh"),
+            "code_executor": ("gpt-6.2-sol", "xhigh"),
             "technical_writer": ("gpt-6-luna", "xhigh"),
         })
 
@@ -124,7 +124,7 @@ class PackageTests(unittest.TestCase):
             changed.write_text("user custom agent")
             installer.install("project", target, force=True)
             self.assertEqual((changed.parent / "code_executor.toml.bak1").read_text(), "user custom agent")
-            self.assertIn('gpt-6.1-sol', changed.read_text())
+            self.assertIn('gpt-6.2-sol', changed.read_text())
 
     def test_policy_marker_preserves_surroundings(self):
         original = "BEGIN\n" + installer.START + "\nold managed text\n" + installer.END + "\nEND\n"

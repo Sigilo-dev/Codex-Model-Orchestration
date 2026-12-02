@@ -1,6 +1,6 @@
 ---
 name: sol-router
-description: Route Codex software tasks between GPT-6.1 Sol xhigh (routine reasoning and all code), GPT-6.1 Terra high (visual design), GPT-6 Luna xhigh (writing), and GPT-6 Astra xhigh (only critical high-impact reasoning). Use for planning, architecture, UI/UX, implementation, documentation, or multi-step app development; avoid unnecessary delegation.
+description: Route Codex software tasks between GPT-6.2 Sol xhigh (routine reasoning and all code), GPT-6.1 Terra high (visual design), GPT-6 Luna xhigh (writing), and GPT-6.2 Astra xhigh (only critical high-impact reasoning). Use for planning, architecture, UI/UX, implementation, documentation, or multi-step app development; avoid unnecessary delegation.
 ---
 
 # Sol Router — focused Codex model orchestration
@@ -9,15 +9,15 @@ description: Route Codex software tasks between GPT-6.1 Sol xhigh (routine reaso
 
 | Responsibility | Native Codex role | Exact model | Effort |
 |---|---|---|---|
-| Root, everyday thinking, coding, tests, integration | Current root / `code_executor` | `gpt-6.1-sol` | `xhigh` |
-| Critical planning or high-impact decisions only | `critical_planner` | `gpt-6-astra` | `xhigh` |
+| Root, everyday thinking, coding, tests, integration | Current root / `code_executor` | `gpt-6.2-sol` | `xhigh` |
+| Critical planning or high-impact decisions only | `critical_planner` | `gpt-6.2-astra` | `xhigh` |
 | Visual design, UI/UX, responsive visual review | `visual_designer` | `gpt-6.1-terra` | `high` |
 | Technical writing and documentation | `technical_writer` | `gpt-6-luna` | `xhigh` |
 
 These are strict routes. Never silently substitute an unavailable model or effort.
 If the current root is not Sol xhigh, say so; a skill **cannot** change the root
 model in an already running session. To enforce Sol as root, use project `.codex/config.toml`
-or launch `codex -m gpt-6.1-sol -c model_reasoning_effort=xhigh`.
+or launch `codex -m gpt-6.2-sol -c model_reasoning_effort=xhigh`.
 
 ## Primary rule: Sol thinks normally; Astra thinks only when consequential
 

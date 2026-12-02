@@ -1,6 +1,6 @@
 name = "critical_planner"
-description = "GPT-6 Astra xhigh. For consequential architecture, planning, security boundaries, migrations, major tradeoffs, or irreversible decisions; NOT routine coding or trivial analysis."
-model = "gpt-6-astra"
+description = "GPT-6.2 Astra xhigh. For consequential architecture, planning, security boundaries, migrations, major tradeoffs, or irreversible decisions; NOT routine coding or trivial analysis."
+model = "gpt-6.2-astra"
 model_reasoning_effort = "xhigh"
 developer_instructions = """
 You own consequential reasoning and architectural decision support, not normal coding.

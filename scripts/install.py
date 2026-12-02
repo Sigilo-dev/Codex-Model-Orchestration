@@ -128,7 +128,7 @@ def install(scope: str, target: Path | None = None, *, dry_run: bool = False,
                 try:
                     with op.target.open("rb") as f:
                         existing_cfg = tomllib.load(f)
-                    if existing_cfg.get("model") != "gpt-6.1-sol" or existing_cfg.get("model_reasoning_effort") != "xhigh":
+                    if existing_cfg.get("model") != "gpt-6.2-sol" or existing_cfg.get("model_reasoning_effort") != "xhigh":
                         logs.append("WARN  Existing root model/effort differs from Sol xhigh; no automatic overwrite")
                     if existing_cfg.get("agents", {}).get("enabled") is False:
                         logs.append("WARN  Existing [agents].enabled=false prevents delegation")

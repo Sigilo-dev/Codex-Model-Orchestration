@@ -4,7 +4,7 @@
 
 Codex root remains the orchestrator, holds approvals and repo permissions,
 coordinates native subagents, and integrates all changes. Root should be
-`gpt-6.1-sol` / `xhigh` through `.codex/config.toml`, or explicit launch
+`gpt-6.2-sol` / `xhigh` through `.codex/config.toml`, or explicit launch
 options. An already-running root cannot be hot-swapped by a skill.
 
 ## Dispatch

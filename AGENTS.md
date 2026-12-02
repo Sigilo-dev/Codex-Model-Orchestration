@@ -5,9 +5,9 @@ Read and apply that skill for engineering work involving architecture, UI/UX,
 implementation, testing, documentation, or orchestration.
 
 - Day-to-day reasoning, all implementation code, integration and validation:
-  GPT-6.1 Sol `gpt-6.1-sol`, `xhigh` (usually the Codex root).
+  GPT-6.2 Sol `gpt-6.2-sol`, `xhigh` (usually the Codex root).
 - High-impact architecture and consequential planning **only**:
-  `critical_planner` (GPT-6 Astra `gpt-6-astra`, `xhigh`).
+  `critical_planner` (GPT-6.2 Astra `gpt-6.2-astra`, `xhigh`).
 - Genuine visual/UX decisions and visual review:
   `visual_designer` (GPT-6.1 Terra `gpt-6.1-terra`, `high`).
 - Substantive documentation and technical writing:
